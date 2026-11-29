@@ -1,0 +1,29 @@
+{
+  "title": "3 PM. Three Staff. Zero Guests.",
+  "cover": { "hero": "crowd", "names": ["Ana", "Leo", "Theo"] },
+  "background": "mint",
+  "output": "video.mp4",
+  "mix": { "pad": "sway" },
+  "scenes": [
+    { "type": "./hook.js", "duration": 4, "peek": false,
+      "say": "Three staff at three p m. Zero guests. That's forty-eight dollars an hour.",
+      "props": { "label": "STAFFING", "line": "3 pm. Three staff. *Zero guests.*", "rate": "$48 / hr" } },
+    { "type": "rush", "duration": 5,
+      "say": "Look at a normal day. The morning rush, the lunch rush, and a long quiet afternoon. But the schedule says three people, all day.",
+      "props": { "caption": "Guests come in *waves*",
+        "label": "GUESTS PER HOUR",
+        "hours": ["7", "8", "9", "10", "11", "12", "1", "2", "3"],
+        "values": [18, 34, 22, 10, 16, 40, 30, 8, 4],
+        "queue": ["Maria", "Leo", "Sam", "Ivan"], "queueLabel": "THE 12 O'CLOCK LINE" } },
+    { "type": "jar", "duration": 4.5,
+      "say": "Say one person too many for two quiet hours, at sixteen dollars an hour. That's thirty-two dollars a day, and over eleven thousand dollars a year.",
+      "props": { "caption": "One extra person, *two quiet hours*",
+        "lines": ["$16 an hour × 2 hours", "× 360 days"],
+        "total": 11520, "currency": "$", "label": "a year" } },
+    { "type": "fix", "duration": 4.5,
+      "say": "So: look at your sales by the hour. Stagger start and finish times around the rushes. And give the quiet hours the prep work, so nobody's just waiting.",
+      "props": { "title": "Staff the waves",
+        "steps": ["Check sales by the hour", "Stagger shifts around the rushes", "Quiet hours get the prep"] } },
+    { "type": "endcard", "duration": 2.6, "say": "Follow for more owner tips.", "props": {} }
+  ]
+}
