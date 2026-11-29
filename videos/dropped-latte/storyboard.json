@@ -1,0 +1,32 @@
+{
+  "title": "One Dropped Latte a Day: What Does It Cost a Year?",
+  "cover": { "hero": "headline" },
+  "background": "paper",
+  "output": "video.mp4",
+  "mix": { "pad": "mellow" },
+  "scenes": [
+    { "type": "./hook.js", "duration": 4, "peek": false,
+      "say": "One dropped latte a day. Guess what that costs you in a year.",
+      "props": { "label": "CAFE MATH", "line": "One dropped latte a day. *Guess the cost.*" } },
+    { "type": "receipt", "duration": 5,
+      "say": "Say each spill costs coffee and milk, ninety-five cents. The cup, twenty. And two minutes of a barista remaking it, fifty cents.",
+      "props": { "caption": "One *spilled* latte",
+        "title": "Remake, 12 oz latte",
+        "items": [
+          { "label": "Coffee and milk", "amount": -0.95 },
+          { "label": "Cup and lid", "amount": -0.20 },
+          { "label": "2 min to remake", "amount": -0.50 }
+        ],
+        "totalLabel": "Each spill", "currency": "$" } },
+    { "type": "jar", "duration": 4.5,
+      "say": "A dollar sixty-five, once a day, three hundred and sixty days. That's almost six hundred dollars a year, on the floor.",
+      "props": { "caption": "Just *one* a day",
+        "lines": ["$1.65 a spill", "× 1 a day", "× 360 days"],
+        "total": 594, "currency": "$", "label": "a year, on the floor" } },
+    { "type": "fix", "duration": 4.5,
+      "say": "So: lids on every to-go cup before it leaves the bar. Trays with a lip for anything over two drinks. And keep a spill log for a week, to see where it happens.",
+      "props": { "title": "Stop the spills",
+        "steps": ["Lid it before it leaves the bar", "Trays with a lip for 3+ drinks", "Keep a spill log for a week"] } },
+    { "type": "endcard", "duration": 2.6, "say": "Follow for more owner tips.", "props": {} }
+  ]
+}
