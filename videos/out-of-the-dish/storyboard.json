@@ -1,0 +1,25 @@
+{
+  "title": "You're Out of the Dish They Came For",
+  "cover": { "hero": "tomato", "name": "Maria" },
+  "background": "butter",
+  "output": "video.mp4",
+  "mix": { "pad": "cosy" },
+  "scenes": [
+    { "type": "./hook.js", "duration": 4, "peek": false, "speaker": "Maria",
+      "say": "You're out? I came here for that.",
+      "props": { "label": "STORY TIME", "line": "You're out? *I came for that.*", "board": "TOMATO SOUP", "soldout": "SOLD OUT" } },
+    { "type": "quote", "duration": 4.5,
+      "say": "Roma Tom didn't just say sorry. Tomorrow's batch is on the stove. Try a spoonful first, on us.",
+      "props": { "name": "Roma Tom", "role": "owner, spoon in hand", "quote": "Try tomorrow's batch first, *on us*." } },
+    { "type": "quote", "duration": 4, "speaker": "Maria",
+      "say": "I got the first taste of tomorrow's soup. Now I ask what's cooking for tomorrow, every time.",
+      "props": { "name": "Maria", "role": "regular, soup fan", "quote": "Now I ask what's *cooking tomorrow*." } },
+    { "type": "fix", "duration": 4.5,
+      "say": "So: tell the team the moment something runs low, before guests find out. Offer one close swap you're proud of. And when you're out, give them a reason to come back.",
+      "props": { "title": "When you run out",
+        "steps": ["Call it before it's gone", "Offer one close swap", "Give a reason to come back"] } },
+    { "type": "endcard", "duration": 3,
+      "say": "Follow for more cafe life.",
+      "props": { "cta": "Follow for more *cafe life*" } }
+  ]
+}
