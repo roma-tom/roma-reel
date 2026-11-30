@@ -1,0 +1,124 @@
+{
+  "title": "Same Shift, $40 Less in Tips. Is That Fair?",
+  "cover": {
+    "hero": "tomato",
+    "name": "Dev"
+  },
+  "background": "paper",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "sway"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.4,
+      "say": "Same shift. So why did Dev make forty dollars less in tips?",
+      "props": {
+        "line": "Same shift. *$40 less* in tips.",
+        "reader": "TIP?",
+        "left": {
+          "name": "Ana",
+          "role": "register",
+          "total": 80
+        },
+        "right": {
+          "name": "Dev",
+          "role": "espresso bar",
+          "total": 40
+        }
+      },
+      "peek": false
+    },
+    {
+      "type": "chat",
+      "duration": 5,
+      "speaker": "Dev",
+      "say": "Ana got eighty dollars in card tips. I got forty. And I made every drink.",
+      "props": {
+        "contact": "Dev",
+        "status": "BARISTA",
+        "messages": [
+          {
+            "from": "them",
+            "text": "Can I ask something awkward?"
+          },
+          {
+            "from": "them",
+            "text": "Ana got $80 in card tips Saturday. I got $40."
+          },
+          {
+            "from": "them",
+            "text": "Same hours. I made every drink."
+          }
+        ]
+      }
+    },
+    {
+      "type": "versus",
+      "duration": 4.5,
+      "say": "The tip screen sits at the register. So tips go to whoever rings up, not whoever makes the drink.",
+      "props": {
+        "caption": "Tips follow the *screen*",
+        "left": {
+          "name": "Ana",
+          "label": "Rings up orders",
+          "value": "$80",
+          "note": "guests tip on her screen"
+        },
+        "right": {
+          "name": "Dev",
+          "label": "Makes every drink",
+          "value": "$40",
+          "note": "guests never see a screen"
+        },
+        "winner": "left"
+      }
+    },
+    {
+      "type": "jar",
+      "duration": 4.5,
+      "say": "Pool the shift's card tips instead. A hundred and twenty dollars, split by hours worked: sixty each.",
+      "props": {
+        "caption": "Pool it, split by *hours*",
+        "lines": [
+          "$120 in card tips",
+          "÷ 12 hours worked",
+          "× 6 hours each"
+        ],
+        "total": 60,
+        "label": "each"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "Pool every shift. Split by hours worked. And owners and managers never take a share. That's federal law.",
+      "props": {
+        "title": "Split tips fairly",
+        "steps": [
+          "Pool card tips every shift",
+          "Split by hours worked",
+          "Owners and managers stay out"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4,
+      "speaker": "Dev",
+      "say": "Sixty dollars each. Fair is all I wanted.",
+      "props": {
+        "name": "Dev",
+        "role": "barista, staying",
+        "quote": "Sixty each. *Fair* is all I wanted."
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 2.6,
+      "say": "Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}
