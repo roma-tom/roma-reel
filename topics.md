@@ -30,7 +30,6 @@ one price, one surprise; {B} an unhappy guest, in their words, won back; {C} a s
 a name or a number. They're ordered so the area (money, guests, staff) changes each time. Make
 these first.
 
-- [ ] The $4 muffin or the $4 drip coffee: which earns more? [quiz] {A} Hook: "Same price. One earns you way more. Which?" (hook idea: a muffin and a cup on a seesaw at exactly level, a question mark pops up; versus, receipt; ends asking for guesses)
 - [ ] Dev wants to quit on a Friday night [story] {C} Hook: (Dev) "Can we talk after close?" (hook idea: the closing shift, Dev hangs up his apron slowly while Roma Tom freezes mid-mop; chat, receipt, fix; what it would cost to replace him, and what Roma Tom does)
 - [ ] Delivery app or your own ordering: how much do you keep? [advice] {A} Hook: "Same $24 order. You keep very different money." (hook idea: the same order bag goes out two doors; from one, a third of the coins fly off on the way; versus, receipt)
 - [ ] The guest who is never happy [story] {B} Hook: (Ivan) "It's fine. It's just not how I like it." (hook idea: Ivan sends the same latte back three times, each one a little different, while Ana's eye twitches; quote, review, fix; Roma Tom asks him to show how he likes it, and he's a regular now)
@@ -156,6 +155,7 @@ Made as videos:
 - [x] Where does your $5 latte actually go? (`videos/five-dollar-latte`)
 - [x] Priya waited 20 minutes for one latte (`videos/priya-twenty-minutes`)
 - [x] Same shift, $40 less in tips: how do you split card tips fairly? (`videos/split-card-tips`)
+- [x] The $4 muffin or the $4 drip coffee: which earns more? (`videos/muffin-or-drip`)
 
 Examples in the style guide:
 

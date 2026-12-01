@@ -1,0 +1,121 @@
+{
+  "title": "The $4 Muffin or the $4 Drip Coffee: Which Earns More?",
+  "cover": {
+    "hero": "headline"
+  },
+  "background": "lime",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "mellow"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.4,
+      "peek": false,
+      "say": "A four dollar muffin and a four dollar drip coffee. Which one earns you more?",
+      "props": {
+        "line": "Same $4. Which *earns more*?",
+        "price": "$4",
+        "left": "muffin",
+        "right": "drip coffee",
+        "mark": "?"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 4.5,
+      "say": "Say the drip sells for four dollars. Beans, cup and milk cost about seventy cents. You keep three thirty.",
+      "props": {
+        "caption": "The *drip coffee*",
+        "title": "DRIP COFFEE · $4.00",
+        "items": [
+          {
+            "label": "Price",
+            "amount": 4.0
+          },
+          {
+            "label": "Beans",
+            "amount": -0.45
+          },
+          {
+            "label": "Cup, lid, sleeve",
+            "amount": -0.2
+          },
+          {
+            "label": "Milk and sugar",
+            "amount": -0.05
+          }
+        ],
+        "totalLabel": "You keep"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 4.5,
+      "say": "The muffin's four dollars too. Say the bakery charges a dollar seventy-five, plus the bag and the ones you toss. You keep a dollar eighty-five.",
+      "props": {
+        "caption": "The *muffin*",
+        "title": "MUFFIN · $4.00",
+        "items": [
+          {
+            "label": "Price",
+            "amount": 4.0
+          },
+          {
+            "label": "From the bakery",
+            "amount": -1.75
+          },
+          {
+            "label": "Bag and napkin",
+            "amount": -0.05
+          },
+          {
+            "label": "Tossed at close",
+            "amount": -0.35
+          }
+        ],
+        "totalLabel": "You keep"
+      }
+    },
+    {
+      "type": "versus",
+      "duration": 4.5,
+      "say": "So the plain drip earns almost twice what the muffin does. What did you guess?",
+      "props": {
+        "caption": "What you keep, *per sale*",
+        "left": {
+          "name": "Maria",
+          "label": "Muffin",
+          "value": "$1.85",
+          "note": "bought in, some tossed"
+        },
+        "right": {
+          "name": "Dev",
+          "label": "Drip coffee",
+          "value": "$3.30",
+          "note": "about 70¢ to make"
+        },
+        "winner": "right"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "So offer a drip with every muffin, and order muffins to what you really sell.",
+      "props": {
+        "title": "Sell the *drip*",
+        "steps": [
+          "Offer drip with every muffin",
+          "Order muffins to real sales"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 2.6,
+      "say": "Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}
