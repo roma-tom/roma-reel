@@ -1,0 +1,147 @@
+{
+  "title": "My Best Cook Wanted to Quit on a Friday Night",
+  "cover": {
+    "hero": "number",
+    "number": "11",
+    "label": "Friday closes in a row"
+  },
+  "background": "blush",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "cosy"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.2,
+      "speaker": "Dev",
+      "say": "Hey, boss. Can we talk after close?",
+      "props": {
+        "line": "Friday close. *Is Dev quitting?*",
+        "quote": "Can we *talk*?"
+      }
+    },
+    {
+      "type": "chat",
+      "duration": 5,
+      "speaker": "Dev",
+      "say": "I've closed eleven Fridays in a row. I missed my sister's birthday. I think I need a different job.",
+      "props": {
+        "contact": "Dev",
+        "status": "LINE COOK",
+        "messages": [
+          {
+            "from": "them",
+            "text": "I've closed 11 Fridays in a row."
+          },
+          {
+            "from": "them",
+            "text": "I missed my sister's birthday."
+          },
+          {
+            "from": "them",
+            "text": "I think I need a different job."
+          }
+        ]
+      }
+    },
+    {
+      "type": "rota",
+      "duration": 4.5,
+      "say": "Roma Tom checked the schedule. Every Friday and Saturday close was Dev's. Dev never said no.",
+      "props": {
+        "caption": "Who *closes*?",
+        "staff": [
+          {
+            "name": "Dev",
+            "shifts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "name": "Ana",
+            "shifts": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "name": "Leo",
+            "shifts": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "highlight": 4
+      }
+    },
+    {
+      "type": "versus",
+      "duration": 4.5,
+      "say": "Replacing a cook like Dev costs about two thousand dollars. Sharing Fridays costs nothing.",
+      "props": {
+        "caption": "Lose Dev, or *share Fridays*?",
+        "left": {
+          "name": "Roma Tom",
+          "label": "Replace Dev",
+          "value": "$2,000",
+          "note": "hiring, training, slow weeks"
+        },
+        "right": {
+          "name": "Ana",
+          "label": "Share the closes",
+          "value": "$0",
+          "note": "one Friday each, in turn"
+        },
+        "winner": "right"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "So rotate the Friday closes. Check in before they ask to talk. And watch the one who never says no.",
+      "props": {
+        "title": "Keep your Dev",
+        "steps": [
+          "Rotate the Friday closes",
+          "Check in before they ask",
+          "Watch who never says no"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4,
+      "speaker": "Dev",
+      "say": "Next Friday, I'm off. And I'm staying.",
+      "props": {
+        "name": "Dev",
+        "role": "line cook, staying",
+        "quote": "Next Friday I'm off. *I'm staying.*"
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 2.6,
+      "say": "Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}
