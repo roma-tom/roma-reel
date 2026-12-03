@@ -1,0 +1,84 @@
+{
+  "title": "Delivery App or Your Own Site: How Much Do You Keep?",
+  "cover": { "hero": "crowd", "names": ["Leo", "Maria", "Dev"] },
+  "background": "sky",
+  "output": "video.mp4",
+  "mix": { "pad": "warm" },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.4,
+      "peek": false,
+      "say": "Same twenty-four dollar order, two ways in. How much do you actually keep?",
+      "props": {
+        "line": "Same $24 order. How much do *you keep*?",
+        "price": "$24",
+        "left": "delivery app",
+        "right": "your own site",
+        "mark": "?"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 4.5,
+      "say": "Say the food and bag cost eight dollars. On a delivery app that takes thirty percent, you keep eight eighty.",
+      "props": {
+        "caption": "On the *delivery app*",
+        "title": "APP ORDER · $24.00",
+        "items": [
+          { "label": "Order", "amount": 24.0 },
+          { "label": "Food", "amount": -7.2 },
+          { "label": "Bag and boxes", "amount": -0.8 },
+          { "label": "App takes 30%", "amount": -7.2 }
+        ],
+        "totalLabel": "You keep"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 4.5,
+      "say": "The same order on your own site, for pickup. The card fee is about a dollar. You keep fifteen.",
+      "props": {
+        "caption": "On *your own site*",
+        "title": "PICKUP ORDER · $24.00",
+        "items": [
+          { "label": "Order", "amount": 24.0 },
+          { "label": "Food", "amount": -7.2 },
+          { "label": "Bag and boxes", "amount": -0.8 },
+          { "label": "Card fee", "amount": -1.0 }
+        ],
+        "totalLabel": "You keep"
+      }
+    },
+    {
+      "type": "versus",
+      "duration": 4.5,
+      "say": "That's six dollars twenty more, every order. But the app is how new guests find you.",
+      "props": {
+        "caption": "What you keep, *per order*",
+        "left": { "name": "Leo", "label": "Delivery app", "value": "$8.80", "note": "after 30% commission" },
+        "right": { "name": "Maria", "label": "Your own site", "value": "$15.00", "note": "card fee only" },
+        "winner": "right"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "So keep the app for new guests, put your link in every bag, and bring your regulars straight to you.",
+      "props": {
+        "title": "Make them yours",
+        "steps": [
+          "Keep the app for new guests",
+          "Put your link in every bag",
+          "Send regulars to your site"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 2.6,
+      "say": "Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}

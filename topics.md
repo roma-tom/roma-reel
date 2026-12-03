@@ -30,7 +30,6 @@ one price, one surprise; {B} an unhappy guest, in their words, won back; {C} a s
 a name or a number. They're ordered so the area (money, guests, staff) changes each time. Make
 these first.
 
-- [ ] Delivery app or your own ordering: how much do you keep? [advice] {A} Hook: "Same $24 order. You keep very different money." (hook idea: the same order bag goes out two doors; from one, a third of the coins fly off on the way; versus, receipt)
 - [ ] The guest who is never happy [story] {B} Hook: (Ivan) "It's fine. It's just not how I like it." (hook idea: Ivan sends the same latte back three times, each one a little different, while Ana's eye twitches; quote, review, fix; Roma Tom asks him to show how he likes it, and he's a regular now)
 - [ ] Guess how many croissants pay the electric bill [quiz] {A} Hook: "Guess how many croissants pay one month of power." (hook idea: croissants stack up on a scale against a power bill until it tips; receipt, jar; ends asking for guesses)
 - [ ] Are you staffing for the rush, or for the whole day? [advice] {C} Hook: "Three staff at 3 pm. Zero guests. That's [hourly number] an hour." (hook idea: three baristas lean on the counter in an empty cafe, polishing the same cup, while a coin drips out of the register every second; rush, rota)
@@ -156,6 +155,7 @@ Made as videos:
 - [x] Same shift, $40 less in tips: how do you split card tips fairly? (`videos/split-card-tips`)
 - [x] The $4 muffin or the $4 drip coffee: which earns more? (`videos/muffin-or-drip`)
 - [x] Dev wants to quit on a Friday night (`videos/dev-friday-night`)
+- [x] Delivery app or your own ordering: how much do you keep? (`videos/delivery-or-own`)
 
 Examples in the style guide:
 
