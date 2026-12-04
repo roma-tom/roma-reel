@@ -1,0 +1,78 @@
+{
+  "title": "The Guest Who Is Never Happy",
+  "cover": { "hero": "tomato", "name": "Ivan", "kicker": "GUESTS", "headline": "It's fine. Just not *how I like it.*" },
+  "background": "butter",
+  "output": "video.mp4",
+  "mix": { "pad": "sway" },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.2,
+      "speaker": "Ivan",
+      "peek": false,
+      "say": "It's fine. It's just not how I like it.",
+      "props": {
+        "line": "Sent back. *Three times.*",
+        "quote": "It's fine. Just not *how I like it.*",
+        "tries": ["TRY 1", "TRY 2", "TRY 3"]
+      }
+    },
+    {
+      "type": "tickets",
+      "duration": 5,
+      "say": "Ana remade Ivan's latte three times. Too hot. Too foamy. Too weak. Twelve minutes for one latte.",
+      "props": {
+        "caption": "One latte, *three* tries",
+        "tickets": [
+          { "table": "TRY 1", "items": ["1 latte", "too hot"], "minutes": 4 },
+          { "table": "TRY 2", "items": ["1 latte", "too foamy"], "minutes": 8 },
+          { "table": "TRY 3", "items": ["1 latte", "too weak"], "minutes": 12 }
+        ],
+        "limit": 10,
+        "goal": "ONE LATTE: 12 MIN",
+        "cook": "Ana"
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "say": "So Roma Tom stopped guessing. Ivan, show me how you like it.",
+      "props": { "name": "Roma Tom", "role": "the owner, try four", "quote": "Ivan, *show me* how you like it." }
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "speaker": "Ivan",
+      "say": "Warm, not hot. One shot. Barely any foam.",
+      "props": { "name": "Ivan", "role": "behind the bar for once", "quote": "Warm, not hot. One shot. *Barely any foam.*" }
+    },
+    {
+      "type": "stampcard",
+      "duration": 5,
+      "say": "Roma Tom wrote it on Ivan's card. Now Ivan is in twice a week, and nobody guesses.",
+      "props": {
+        "caption": "Written on *his card*",
+        "title": "Ivan's usual",
+        "stamps": 8,
+        "filled": 8,
+        "reward": "Warm, one shot, *barely any foam*",
+        "name": "Ivan"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 5,
+      "say": "Sent back twice? Stop guessing. Ask them to show you, then write it down.",
+      "props": {
+        "title": "Sent back twice?",
+        "steps": ["Stop guessing", "Ask them to show you", "Write it down for next time"]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 3,
+      "say": "Tag the barista who's made it three times. Follow for more cafe life.",
+      "props": { "cta": "Follow for more *cafe life*" }
+    }
+  ]
+}
