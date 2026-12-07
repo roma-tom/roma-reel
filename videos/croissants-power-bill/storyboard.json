@@ -1,0 +1,140 @@
+{
+  "title": "How Many Croissants Pay the Power Bill?",
+  "cover": {
+    "hero": "headline",
+    "kicker": "QUICK QUIZ"
+  },
+  "background": "paper",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "mellow"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.4,
+      "peek": false,
+      "say": "Guess how many croissants it takes to pay one month's power bill.",
+      "props": {
+        "line": "How many croissants pay the *power bill*?",
+        "bill": "POWER · ONE MONTH",
+        "amount": "$1,200",
+        "tag": "STILL HEAVIER"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 4.5,
+      "say": "Say a croissant sells for four seventy-five. Butter, flour and the rest cost about seventy-five cents. You keep four dollars.",
+      "props": {
+        "caption": "One *croissant*",
+        "title": "CROISSANT · $4.75",
+        "items": [
+          {
+            "label": "Croissant",
+            "amount": 4.75
+          },
+          {
+            "label": "Butter",
+            "amount": -0.45
+          },
+          {
+            "label": "Flour, milk, egg",
+            "amount": -0.15
+          },
+          {
+            "label": "Bag and napkin",
+            "amount": -0.05
+          },
+          {
+            "label": "Tossed at close",
+            "amount": -0.1
+          }
+        ],
+        "totalLabel": "You keep"
+      }
+    },
+    {
+      "type": "jar",
+      "duration": 4.5,
+      "say": "Say your power bill is twelve hundred dollars a month. Divide by four, and that's three hundred croissants.",
+      "props": {
+        "caption": "The *answer*",
+        "lines": [
+          "$1,200 power a month",
+          "÷ $4 kept per croissant"
+        ],
+        "total": 300,
+        "currency": "",
+        "label": "croissants a month"
+      }
+    },
+    {
+      "type": "calendar",
+      "duration": 4.5,
+      "say": "That's ten croissants every single day, just to keep the lights and ovens on.",
+      "props": {
+        "caption": "Every *day*",
+        "month": "ONE MONTH",
+        "start": 0,
+        "days": 30,
+        "marks": {
+          "1": "dot",
+          "2": "dot",
+          "3": "dot",
+          "4": "dot",
+          "5": "dot",
+          "6": "dot",
+          "7": "dot",
+          "8": "dot",
+          "9": "dot",
+          "10": "dot",
+          "11": "dot",
+          "12": "dot",
+          "13": "dot",
+          "14": "dot",
+          "15": "dot",
+          "16": "dot",
+          "17": "dot",
+          "18": "dot",
+          "19": "dot",
+          "20": "dot",
+          "21": "dot",
+          "22": "dot",
+          "23": "dot",
+          "24": "dot",
+          "25": "dot",
+          "26": "dot",
+          "27": "dot",
+          "28": "dot",
+          "29": "dot",
+          "30": "dot"
+        },
+        "legend": [
+          {
+            "mark": "dot",
+            "label": "10 croissants, just for power"
+          }
+        ]
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "To use less power, switch ovens off between bakes, and check your fridge door seals.",
+      "props": {
+        "title": "Use less power",
+        "steps": [
+          "Ovens off between bakes",
+          "Check fridge door seals"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 3,
+      "say": "What did you guess? Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}
