@@ -30,7 +30,6 @@ one price, one surprise; {B} an unhappy guest, in their words, won back; {C} a s
 a name or a number. They're ordered so the area (money, guests, staff) changes each time. Make
 these first.
 
-- [ ] Are you staffing for the rush, or for the whole day? [advice] {C} Hook: "Three staff at 3 pm. Zero guests. That's [hourly number] an hour." (hook idea: three baristas lean on the counter in an empty cafe, polishing the same cup, while a coin drips out of the register every second; rush, rota)
 - [ ] Leo's order came out wrong. Twice. [story] {B} Hook: (Leo) "This isn't what I ordered. Again." (hook idea: a plate slides in front of Leo, he lifts the bun, wrong; it slides away and comes back, wrong again; tickets, quote, fix; ends with the fix at the pass and Leo back next week)
 - [ ] One dropped latte a day: what does it cost a year? [advice] {A} Hook: "One dropped latte a day. That's [yearly number] a year." (hook idea: a latte slips off a tray in slow motion and splashes; each drop turns into a coin rolling under the counter; jar, fix)
 - [ ] Your new hire froze on their first rush [advice] {C} Hook: "Day two. First rush. Theo froze." (hook idea: tickets pile up on the rail while Theo stands perfectly still with a milk jug, the steam wand screaming; tickets, day, fix: how to train a new hire in week one)
@@ -156,6 +155,7 @@ Made as videos:
 - [x] Delivery app or your own ordering: how much do you keep? (`videos/delivery-or-own`)
 - [x] The guest who is never happy (`videos/never-happy`)
 - [x] Guess how many croissants pay the electric bill (`videos/croissants-power-bill`)
+- [x] Are you staffing for the rush, or for the whole day? (`videos/rush-or-whole-day`)
 
 Examples in the style guide:
 

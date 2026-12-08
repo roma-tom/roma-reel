@@ -1,0 +1,172 @@
+{
+  "title": "Are You Staffing for the Rush or the Whole Day?",
+  "cover": {
+    "hero": "number",
+    "kicker": "STAFF",
+    "headline": "Staffing for the rush, or the *whole day*?",
+    "number": "$3,240",
+    "label": "a month on quiet hours"
+  },
+  "background": "blush",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "drift"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.6,
+      "peek": false,
+      "say": "Three in the afternoon. Three staff on. Zero guests. Who's paying for that?",
+      "props": {
+        "line": "3 pm. Three staff. *Zero guests.*",
+        "tag": "$54 AN HOUR"
+      }
+    },
+    {
+      "type": "rush",
+      "duration": 5,
+      "say": "The rush is at eight. By three, the room is empty. Say each barista costs eighteen dollars an hour. That's fifty-four an hour, for an empty room.",
+      "props": {
+        "caption": "Your day isn't *flat*",
+        "label": "GUESTS PER HOUR",
+        "hours": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "values": [
+          16,
+          42,
+          28,
+          14,
+          18,
+          34,
+          24,
+          8,
+          4,
+          5
+        ],
+        "queue": [
+          "Maria",
+          "Dev",
+          "Priya",
+          "Sam",
+          "Ivan"
+        ],
+        "queueLabel": "THE 8 AM LINE"
+      },
+      "peek": false
+    },
+    {
+      "type": "rota",
+      "duration": 5,
+      "say": "So stagger the shifts. Leo and Theo leave at two, and Ana runs the quiet afternoon.",
+      "props": {
+        "caption": "Staff the *rush*",
+        "days": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "staff": [
+          {
+            "name": "Ana",
+            "shifts": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "Leo",
+            "shifts": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Theo",
+            "shifts": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "highlight": 8
+      }
+    },
+    {
+      "type": "jar",
+      "duration": 5,
+      "say": "Two fewer staff for three quiet hours, every day. That's three thousand two hundred and forty dollars a month.",
+      "props": {
+        "caption": "Quiet hours add *up*",
+        "lines": [
+          "2 staff × 3 quiet hours",
+          "× $18 an hour",
+          "× 30 days"
+        ],
+        "total": 3240,
+        "label": "a month"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 5,
+      "say": "Count guests by the hour, stagger start times, and save prep for the quiet. Same team, better timing.",
+      "props": {
+        "caption": "Same team, better *timing*",
+        "title": "The fix",
+        "steps": [
+          "Count guests by the hour",
+          "Stagger start times",
+          "Save prep for the quiet"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 2.6,
+      "say": "Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}
