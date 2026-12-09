@@ -1,0 +1,110 @@
+{
+  "title": "His Order Came Out Wrong. Twice.",
+  "cover": {
+    "hero": "tomato",
+    "name": "Leo",
+    "kicker": "GUESTS",
+    "headline": "This isn't what I ordered. *Again.*"
+  },
+  "background": "sky",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "sway"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.2,
+      "speaker": "Leo",
+      "peek": false,
+      "say": "This isn't what I ordered. Again.",
+      "props": {
+        "line": "This isn't what I ordered. *Again.*",
+        "tries": [
+          "PLATE 1",
+          "PLATE 2"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "speaker": "Leo",
+      "say": "I said no onions. Twice. And both burgers came out with onions.",
+      "props": {
+        "name": "Leo",
+        "role": "first visit",
+        "quote": "I said no onions. *Twice.*"
+      }
+    },
+    {
+      "type": "tickets",
+      "duration": 5,
+      "say": "No onions was said at the counter, but never written on the ticket. So Dev remade it from the same ticket. Onions again.",
+      "props": {
+        "caption": "The note never made *the ticket*",
+        "tickets": [
+          {
+            "table": "T4",
+            "items": [
+              "1 burger",
+              "1 fries"
+            ],
+            "minutes": 9
+          },
+          {
+            "table": "T4 REDO",
+            "items": [
+              "1 burger"
+            ],
+            "minutes": 17
+          }
+        ],
+        "limit": 12,
+        "goal": "NO ONIONS: NOT ON IT",
+        "cook": "Dev"
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "say": "So Roma Tom brought the third burger out himself. Leo, that's on us. Lunch is on me.",
+      "props": {
+        "name": "Roma Tom",
+        "role": "the owner, plate three",
+        "quote": "Leo, that's on us. *Lunch is on me.*"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 5,
+      "say": "Now every order gets read back, every change goes on the ticket, and the pass checks every plate.",
+      "props": {
+        "title": "Wrong twice?",
+        "steps": [
+          "Read the order back",
+          "Every change on the ticket",
+          "Check each plate at the pass"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "say": "Leo came back the next week. No onions. Perfect.",
+      "props": {
+        "name": "Leo",
+        "role": "back the next week",
+        "quote": "No onions. *Perfect.*"
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 3,
+      "say": "Follow for more cafe life.",
+      "props": {
+        "cta": "Follow for more *cafe life*"
+      }
+    }
+  ]
+}
