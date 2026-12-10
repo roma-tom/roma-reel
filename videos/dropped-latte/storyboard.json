@@ -1,0 +1,91 @@
+{
+  "title": "What Does One Dropped Latte a Day Cost?",
+  "cover": {
+    "hero": "crowd",
+    "names": [
+      "Theo",
+      "Maria",
+      "Dev"
+    ],
+    "kicker": "CAFE MATH"
+  },
+  "background": "mint",
+  "output": "video.mp4",
+  "mix": {
+    "pad": "sunny"
+  },
+  "scenes": [
+    {
+      "type": "./hook.js",
+      "duration": 3.4,
+      "peek": false,
+      "say": "One dropped latte a day. Guess what that costs you in a year.",
+      "props": {
+        "line": "One dropped latte a day: *what's it cost?*",
+        "tag": "EVERY SINGLE DAY"
+      }
+    },
+    {
+      "type": "receipt",
+      "duration": 5,
+      "say": "Say the espresso, milk, cup and two minutes of barista time cost a dollar seventy-five to make again.",
+      "props": {
+        "caption": "One *dropped* latte",
+        "title": "MAKE IT AGAIN",
+        "items": [
+          {
+            "label": "Espresso",
+            "amount": 0.6
+          },
+          {
+            "label": "Milk",
+            "amount": 0.35
+          },
+          {
+            "label": "Cup and lid",
+            "amount": 0.2
+          },
+          {
+            "label": "Barista, 2 minutes",
+            "amount": 0.6
+          }
+        ],
+        "totalLabel": "Lost"
+      }
+    },
+    {
+      "type": "jar",
+      "duration": 4.5,
+      "say": "One a day, three hundred sixty days a year. That's six hundred thirty dollars on the floor.",
+      "props": {
+        "caption": "The *answer*",
+        "lines": [
+          "$1.75 a latte",
+          "× 1 a day",
+          "× 360 days open"
+        ],
+        "total": 630,
+        "label": "a year"
+      }
+    },
+    {
+      "type": "fix",
+      "duration": 4.5,
+      "say": "For fewer drops, put non-slip mats on your trays, fill a finger below the rim, and say behind when you pass someone.",
+      "props": {
+        "title": "Fewer drops",
+        "steps": [
+          "Non-slip mats on trays",
+          "Fill a finger below the rim",
+          "Say \"behind\" when you pass"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "duration": 3,
+      "say": "What did you guess? Follow for more owner tips.",
+      "props": {}
+    }
+  ]
+}

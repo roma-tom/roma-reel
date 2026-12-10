@@ -30,7 +30,6 @@ one price, one surprise; {B} an unhappy guest, in their words, won back; {C} a s
 a name or a number. They're ordered so the area (money, guests, staff) changes each time. Make
 these first.
 
-- [ ] One dropped latte a day: what does it cost a year? [advice] {A} Hook: "One dropped latte a day. That's [yearly number] a year." (hook idea: a latte slips off a tray in slow motion and splashes; each drop turns into a coin rolling under the counter; jar, fix)
 - [ ] Your new hire froze on their first rush [advice] {C} Hook: "Day two. First rush. Theo froze." (hook idea: tickets pile up on the rail while Theo stands perfectly still with a milk jug, the steam wand screaming; tickets, day, fix: how to train a new hire in week one)
 - [ ] Should you charge for to-go cups? [advice] {A} Hook: "Every to-go cup costs you [cents]. Who pays?" (hook idea: a tower of to-go cups, lids and sleeves grows taller with every order while a coin drops off for each; pricetag, versus)
 - [ ] You're out of the dish they came for [story] {B} Hook: (Maria) "You're out? I came here for that." (hook idea: Maria's face falls as Dev holds up an empty pan; tickets, quote, fix; how to handle running out mid-service, and Maria gets a first taste of tomorrow's batch)
@@ -156,6 +155,7 @@ Made as videos:
 - [x] Guess how many croissants pay the electric bill (`videos/croissants-power-bill`)
 - [x] Are you staffing for the rush, or for the whole day? (`videos/rush-or-whole-day`)
 - [x] Leo's order came out wrong. Twice. (`videos/leo-wrong-order`)
+- [x] One dropped latte a day: what does it cost a year? (`videos/dropped-latte`)
 
 Examples in the style guide:
 
